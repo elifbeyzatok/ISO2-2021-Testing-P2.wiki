@@ -10,7 +10,7 @@
 * We decided whether to work with source code or pseudo code.
 * Nisa and Elif wrote code samples as prototypes.
 
-## 07/12/2021 MEETING-3
+## 06/12/2021 MEETING-3
 * Elif started writing source code.
 * Elif prepared an excel file for test cases.
 * We worked on JUnit.
