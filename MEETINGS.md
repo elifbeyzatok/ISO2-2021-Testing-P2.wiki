@@ -18,6 +18,7 @@
 ## 11/12/2021 MEETING-4
 * Elif created a Repository for our project.
 * We decided to create the test cases on 13th December.
+* We dwelled on Maven.
 
 ## 14/12/2021 MEETING-5
 * Nisa searched that what Maven is.
@@ -39,6 +40,10 @@
 * We decided to begin Maven reporting.
 * We went over the work done so far.
 * We decided to upload documents and codes.
+
+## 19/12/2021 MEETING-9
+
+## 21/12/2021 MEETING-10
 
 
 
