@@ -40,6 +40,8 @@
 * We decided to begin Maven reporting.
 * We went over the work done so far.
 * We decided to upload documents and codes.
+* New tasks have been shared.
+* We discussed the shortcomings.
 
 ## 19/12/2021 MEETING-9
 
