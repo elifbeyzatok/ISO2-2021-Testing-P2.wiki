@@ -6,6 +6,7 @@
 * When the test cases are run, the coverage page opens and looks like this.
 
 ## Result of the Test Cases in Excel
+### Table of test cases
 ![Table of test cases](https://i.postimg.cc/xTCBsLxs/Test-Cases.png)
 ![](https://i.postimg.cc/02VPj834/amount-Of-Test-Cases.png)
 
