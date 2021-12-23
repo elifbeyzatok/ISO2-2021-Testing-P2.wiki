@@ -43,9 +43,7 @@
 * New tasks have been shared.
 * We discussed the shortcomings.
 
-## 19/12/2021 MEETING-9
 
-## 21/12/2021 MEETING-10
 
 
 
