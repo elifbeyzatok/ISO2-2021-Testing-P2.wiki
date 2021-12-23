@@ -2,8 +2,8 @@
 * We made the plan of the project together.
 * We created a calendar for our project.
 
-![](https://i.postimg.cc/prxZjJw2/our-calender-colors-new.png)
-![calender](https://i.postimg.cc/NFfXYChr/our-calender-new.png)
+![](https://i.postimg.cc/C5CXGcRZ/Screenshot-2021-12-23-111622.png)
+![calender](https://i.postimg.cc/CKZ2PhZp/Screenshot-2021-12-23-111510.png)
 
 ## 03/12/2021 MEETING-2
 * We shared the task of the project.
